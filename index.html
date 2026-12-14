@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Todo</h1>
+    <form id="add-form">
+      <label for="new-title" class="sr-only">Nowe zadanie</label>
+      <input id="new-title" type="text" placeholder="Co jest do zrobienia?" autocomplete="off" autofocus>
+      <button type="submit">Dodaj</button>
+    </form>
+    <ul id="list" aria-label="Lista zadań"></ul>
+    <footer>
+      <span id="count" aria-live="polite"></span>
+      <nav id="filters" aria-label="Filtry">
+        <a href="#/all" data-filter="all">Wszystkie</a>
+        <a href="#/active" data-filter="active">Aktywne</a>
+        <a href="#/done" data-filter="done">Zrobione</a>
+      </nav>
+      <button id="clear" type="button">Usuń zrobione</button>
+    </footer>
+  </main>
+</body>
+</html>
