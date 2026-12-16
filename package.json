@@ -1,0 +1,9 @@
+{
+  "name": "todoapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Todo app: REST API with durable JSON storage + static frontend",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
