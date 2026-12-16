@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Todo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <header><h1>Do zrobienia</h1><p class="sub" id="counter" aria-live="polite"></p></header>
+  <form id="add-form" autocomplete="off">
+    <label for="new-title" class="sr">Nowe zadanie</label>
+    <input id="new-title" placeholder="Co jest do zrobienia?" maxlength="200" autofocus>
+    <button type="submit">Dodaj</button>
+  </form>
+  <nav class="filters" id="filters" aria-label="Filtr zadań">
+    <button data-filter="all" aria-pressed="true">Wszystkie</button>
+    <button data-filter="active" aria-pressed="false">Aktywne</button>
+    <button data-filter="done" aria-pressed="false">Ukończone</button>
+  </nav>
+  <p id="status" class="status" role="status"></p>
+  <ul id="list" aria-label="Lista zadań"></ul>
+  <footer><button id="clear" class="link" type="button">Wyczyść ukończone</button></footer>
+</main>
+<div id="toasts" role="alert" aria-live="assertive"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
